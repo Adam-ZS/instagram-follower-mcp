@@ -1,0 +1,16 @@
+[project]
+name = "instagram-follower-mcp"
+version = "0.1.0"
+description = "Review Instagram followers from local exports or a visible Firefox session via MCP."
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.12,<2", "playwright>=1.51,<2"]
+
+[project.scripts]
+instagram-follower-mcp = "follower_mcp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+include = ["follower_mcp.py"]

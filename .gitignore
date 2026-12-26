@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/follower_mcp.py
+!/assets/
+!/assets/banner.svg
+!/tests/
+!/tests/test_server.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml

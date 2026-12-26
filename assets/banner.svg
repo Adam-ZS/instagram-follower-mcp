@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title">
+<title id="title">Instagram Follower MCP — Local review and precise follower controls</title>
+<defs>
+<radialGradient id="bg" cx=".83" cy=".55" r=".78"><stop stop-color="#3c2460"/><stop offset="1" stop-color="#100f1b"/></radialGradient>
+<linearGradient id="accent"><stop stop-color="#ffbd7e"/><stop offset=".52" stop-color="#ff78ac"/><stop offset="1" stop-color="#c19aff"/></linearGradient>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d8baff" opacity=".25"/></pattern>
+</defs>
+<rect width="1120" height="340" rx="24" fill="url(#bg)"/>
+<rect x="615" width="490" height="340" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<g transform="translate(58 49)">
+<circle cx="6" cy="6" r="6" fill="#75e8c5"/>
+<text x="23" y="11" font-size="14" letter-spacing="3" fill="#c8c1da">LOCAL  /  STDIO</text>
+<text y="92" font-size="68" font-weight="700" fill="white" letter-spacing="-3">Instagram</text>
+<text y="169" font-size="68" font-weight="700" fill="url(#accent)" letter-spacing="-3">Follower MCP</text>
+<text y="226" font-size="21" fill="#d2cce3">Review your followers. Keep mutuals out.</text>
+</g>
+<g transform="translate(674 43)">
+<rect width="386" height="254" rx="21" fill="#1b1729" stroke="#68517d"/>
+<text x="26" y="40" fill="#e5dfef" font-weight="bold" font-size="17">Followers</text>
+<g fill="none" stroke="#ae9ac7" stroke-width="2"><circle cx="345" cy="32" r="8"/><path d="m351 38 7 7"/></g>
+<path d="M0 60H386" stroke="#41374d"/>
+<g fill="url(#accent)"><circle cx="46" cy="96" r="19"/><circle cx="46" cy="158" r="19"/><circle cx="46" cy="220" r="19"/></g>
+<g stroke-linecap="round" stroke-width="7"><path stroke="#ebe3ff" d="M85 90h112M85 152h84M85 214h100"/><path stroke="#66577b" d="M85 104h69M85 166h56M85 228h78"/></g>
+<rect x="255" y="80" width="105" height="32" rx="16" fill="#223838"/>
+<text x="307" y="101" font-size="14" text-anchor="middle" fill="#86edce">Mutual</text>
+<rect x="255" y="142" width="105" height="32" rx="16" fill="#412b47"/>
+<text x="307" y="163" font-size="14" text-anchor="middle" fill="#ffb1ce">Review</text>
+<path d="M260 220h92" stroke="#685784" stroke-width="7" stroke-linecap="round"/>
+</g></g></svg>
